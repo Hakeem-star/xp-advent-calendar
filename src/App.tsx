@@ -2,6 +2,7 @@ import { Day } from "./Day";
 import "./App.css";
 import { useEffect } from "react";
 import { createSnow, showSnow } from "pure-snow.js";
+import { publicAsset } from "./assetUrl";
 
 const isDecember = new Date().getMonth() === 11;
 const currentDate = new Date().getUTCDate();
@@ -72,7 +73,9 @@ function App() {
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              backgroundImage: 'url("./christmas-x-blue-tree.webp")',
+              backgroundImage: `url("${publicAsset(
+                "christmas-x-blue-tree.webp"
+              )}")`,
               backgroundRepeat: "no-repeat",
               backgroundPosition: "center",
               backgroundSize: "contain",

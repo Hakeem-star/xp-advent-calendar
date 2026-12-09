@@ -153,8 +153,8 @@ export const activities = [
   {
     id: 9,
     joke: {
-      q: "Why did the gingerbread man go to the doctor?",
-      a: "He felt crumbly!",
+      q: "“What day is today, Adam?”",
+      a: "“For the last time, it’s Christmas, Eve.”",
     },
     riddle: {
       q: "I'm tall and green with lights so bright, I'm the centerpiece on Christmas night. What am I?",
@@ -172,8 +172,8 @@ export const activities = [
   {
     id: 10,
     joke: {
-      q: "What do you call a cat on the beach at Christmas?",
-      a: "Sandy Claws!",
+      q: "I recently became a buddhist... ... but I still celebrate Christmas.",
+      a: "So when December comes around I sit under the Christmas tree, wrap myself in wrapping paper and live in the present.",
     },
     riddle: {
       q: "I'm made of snow, I'm round and white, I roll and roll with all my might. What am I?",
@@ -191,8 +191,8 @@ export const activities = [
   {
     id: 11,
     joke: {
-      q: "Why was the ornament addicted to Christmas?",
-      a: "It was hooked on trees!",
+      q: "“Boss, can I have a week off around Christmas?”",
+      a: "Boss: It’s May. “Sorry. May I have a week off around Christmas?”",
     },
     riddle: {
       q: "I'm silver and gold, I sparkle and shine, on Christmas trees I look divine. What am I?",
@@ -210,8 +210,8 @@ export const activities = [
   {
     id: 12,
     joke: {
-      q: "What do you call a sleeping bull at Christmas?",
-      a: "A bulldozer!",
+      q: "I was about 12 when my mom told me that Santa Claus was my father.",
+      a: "I’m not sure if she ever told my dad",
     },
     riddle: {
       q: "I'm white and cold, I fall from the sky, I make the world pretty as I drift by. What am I?",
@@ -228,7 +228,10 @@ export const activities = [
   },
   {
     id: 13,
-    joke: { q: "What do you call a greedy elf?", a: "Elfish!" },
+    joke: {
+      q: "What do you call a bankrupt Santa?",
+      a: "Saint Nickel-less",
+    },
     riddle: {
       q: "I'm hot and sweet, with marshmallows on top, on cold winter nights I really hit the spot. What am I?",
       a: "Hot chocolate",
@@ -245,8 +248,8 @@ export const activities = [
   {
     id: 14,
     joke: {
-      q: "Why don't you ever see Santa in the hospital?",
-      a: "Because he has private elf care!",
+      q: "Santa is nearby...",
+      a: "I can feel his presents...",
     },
     riddle: {
       q: "I'm baked in the oven, I'm sweet as can be, I'm shaped like a person for all to see. What am I?",
@@ -261,8 +264,8 @@ export const activities = [
   {
     id: 15,
     joke: {
-      q: "What do you call a Christmas tree that knows karate?",
-      a: "Spruce Lee!",
+      q: "Hey dad, is it going to snow on Christmas?",
+      a: "I don’t know son. It’s still up in the air.",
     },
     riddle: {
       q: "I'm pulled by reindeer across the night sky, delivering presents as I fly by. What am I?",
@@ -279,7 +282,10 @@ export const activities = [
   },
   {
     id: 16,
-    joke: { q: "What do you call an obnoxious reindeer?", a: "Rude-olph!" },
+    joke: {
+      q: "What do you call people who are afraid of Santa Claus?",
+      a: "Claustrophobic.",
+    },
     riddle: {
       q: "I'm round and shiny, I hang with care, I reflect the lights everywhere. What am I?",
       a: "A Christmas ornament",
@@ -296,8 +302,8 @@ export const activities = [
   {
     id: 17,
     joke: {
-      q: "Why did Santa go to music school?",
-      a: "To improve his wrapping skills!",
+      q: "How much does Santa pay for parking?",
+      a: "Nothing, it’s on the house",
     },
     riddle: {
       q: "I'm made of ice, I hang down low, from roofs and gutters I like to grow. What am I?",
@@ -315,8 +321,8 @@ export const activities = [
   {
     id: 18,
     joke: {
-      q: "What do you call a kid who doesn't believe in Santa?",
-      a: "A rebel without a Claus!",
+      q: "If you love Christmas so much then...",
+      a: "Why don’t you MERRY it!?!",
     },
     riddle: {
       q: "I'm red and green, I have sharp leaves, I'm used for decoration during Christmas Eve. What am I?",
@@ -334,8 +340,8 @@ export const activities = [
   {
     id: 19,
     joke: {
-      q: "What do you call Santa when he's broke?",
-      a: "Saint Nickel-less!",
+      q: "Where does Santa stay during vacations?",
+      a: "At the ho-ho-hotel",
     },
     riddle: {
       q: "I'm a season of joy, of giving and cheer, I come once a year when Christmas is near. What am I?",
@@ -353,8 +359,8 @@ export const activities = [
   {
     id: 20,
     joke: {
-      q: "Why was the Christmas cookie sad?",
-      a: "Because it felt crumbly!",
+      q: "What kind of music do elves like?",
+      a: "Wrap music",
     },
     riddle: {
       q: "I'm a plant with white berries, hung up high, couples kiss beneath me as they pass by. What am I?",
@@ -372,8 +378,8 @@ export const activities = [
   {
     id: 21,
     joke: {
-      q: "What do you call a Christmas tree in a bad mood?",
-      a: "A snap dragon!",
+      q: "Why did the snowman go to the garden?",
+      a: "To pick his nose",
     },
     riddle: {
       q: "I'm a jolly old man with a beard so white, I deliver presents on Christmas night. Who am I?",
@@ -391,8 +397,8 @@ export const activities = [
   {
     id: 22,
     joke: {
-      q: "Why are mummies such big fans of Christmas?",
-      a: "Because they enjoy wrapping.",
+      q: "Why don’t you ever see Santa in the hospital?",
+      a: "Because he has private elf care",
     },
     riddle: {
       q: "I'm a sweet treat, striped red and white, I'm shaped like a hook, a Christmas delight. What am I?",
@@ -410,8 +416,8 @@ export const activities = [
   {
     id: 23,
     joke: {
-      q: "Knock, knock!",
-      a: ["Who’s there?", "Luke.", "Luke who?", "Luke at all those presents!"],
+      q: "I heard Santa might be a little late this year because a reindeer stepped on his foot.",
+      a: "Luckily it missed the toe.",
     },
     riddle: {
       q: "I'm a time of peace, of love and of light, I'm celebrated on December 25th night. What am I?",

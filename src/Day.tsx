@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
+import { publicAsset } from "./assetUrl";
 
 const disabledIndexes = [9, 10, 15, 16, 21, 22];
 
@@ -91,7 +92,7 @@ export function Day({
             visibility: isPastCurrentDay ? "hidden" : "visible",
             position: "absolute",
             top: 0,
-            backgroundImage: `url("./guests/${guest}")`,
+            backgroundImage: `url("${publicAsset("guests/" + guest)}")`,
             backgroundRepeat: "no-repeat",
             backgroundPosition: "center",
             backgroundSize: "contain",
